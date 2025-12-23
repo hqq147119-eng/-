@@ -1,0 +1,5 @@
+{
+  "name": "数据分析",
+  "description": "一个综合性的社交媒体视频数据追踪看板，支持统计抖音、小红书、视频号的播放量与点赞量，并利用 Gemini AI 提供内容洞察。",
+  "requestFramePermissions": []
+}
